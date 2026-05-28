@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Deep Ledger 隐私政策</title>
+  <style>
+    :root{
+      --bg:#f7f4ec;
+      --card:#ffffff;
+      --text:#161616;
+      --sub:#6f6a5f;
+      --line:#e8dfcc;
+      --brand:#f2c94c;
+      --brand-dark:#9a6a00;
+      --ink:#111111;
+      --ok:#178a4d;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#fff8e6 0%,var(--bg) 220px);
+      color:var(--text);
+      font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+      line-height:1.68;
+    }
+    .hero{
+      padding:34px 18px 24px;
+      border-bottom:1px solid var(--line);
+      background:rgba(255,255,255,.72);
+      backdrop-filter:blur(10px);
+    }
+    .hero-inner{max-width:900px;margin:0 auto}
+    h1{margin:0;font-size:28px;line-height:1.2;font-weight:900;letter-spacing:.2px}
+    .subtitle{margin-top:10px;color:var(--sub);font-size:14px}
+    .badge{
+      display:inline-flex;
+      gap:8px;
+      align-items:center;
+      margin-top:16px;
+      padding:7px 12px;
+      border-radius:999px;
+      color:var(--brand-dark);
+      background:rgba(242,201,76,.22);
+      border:1px solid rgba(154,106,0,.14);
+      font-size:13px;
+      font-weight:700;
+    }
+    .wrap{max-width:900px;margin:0 auto;padding:18px 14px 46px}
+    .card{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:18px;
+      margin:14px 0;
+      box-shadow:0 12px 28px rgba(92,68,20,.06);
+    }
+    h2{margin:0 0 10px;font-size:17px;line-height:1.35;font-weight:850}
+    p{margin:8px 0}
+    ul{margin:8px 0 0;padding-left:20px}
+    li{margin:7px 0}
+    a{color:var(--brand-dark);font-weight:700;text-decoration:none}
+    a:hover{text-decoration:underline}
+    .note{font-size:13px;color:var(--sub)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:12px}
+    .chip{border:1px solid var(--line);background:#fffdf7;border-radius:14px;padding:12px}
+    .chip b{display:block;font-size:14px}
+    .chip span{display:block;margin-top:4px;color:var(--sub);font-size:13px}
+    .ok{color:var(--ok);font-weight:800}
+    code{padding:2px 6px;border-radius:7px;background:#f5f0e4;border:1px solid var(--line)}
+    footer{max-width:900px;margin:0 auto;padding:0 14px 32px;color:var(--sub);font-size:13px}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>Deep Ledger 隐私政策</h1>
+      <p class="subtitle">本政策说明 Deep Ledger 如何处理你在使用个人资产账本、收支记录与投资记录功能时产生的数据。</p>
+      <div class="badge">生效日期：2026-05-28　|　版本：1.0.1　|　适用于：iOS App「Deep Ledger」</div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>一、我们是谁</h2>
+      <p>Deep Ledger（以下简称“本应用”或“我们”）是一款个人资产记录与理财账本管理工具，用于帮助用户记录资产、负债、收支、账户和投资持仓等信息。</p>
+      <p class="note">运营者：<code>黄国阳</code>　联系邮箱：<a href="mailto:2044859@qq.com">2044859@qq.com</a></p>
+    </section>
+
+    <section class="card">
+      <h2>二、我们处理哪些信息</h2>
+      <p>为提供核心功能，我们可能会处理以下由你主动输入、选择或在使用过程中产生的信息：</p>
+      <ul>
+        <li><b>账本与账户数据：</b>账户名称、账户类型、资产与负债金额、币种、分类、备注、日期、转账关系等。</li>
+        <li><b>投资记录数据：</b>券商/基金/加密货币平台名称、持仓名称、代码、数量、成本、交易记录、收益记录、行情或净值查询结果等。</li>
+        <li><b>图片数据：</b>你从相册选择或通过相机拍摄的图片，可用于交易凭证或账户自定义图标。</li>
+        <li><b>网络请求数据：</b>当你使用行情、净值、汇率或标的搜索功能时，本应用可能向第三方数据源发起请求，请求中可能包含标的代码、关键词或币种。</li>
+        <li><b>本地设置数据：</b>主题显示、隐藏金额、资产偏好、统计偏好、排序与筛选设置等。</li>
+      </ul>
+      <div class="grid">
+        <div class="chip"><b>是否读取通讯录/短信？</b><span class="ok">不会。</span></div>
+        <div class="chip"><b>是否出售个人信息？</b><span class="ok">不会。</span></div>
+        <div class="chip"><b>是否提供金融交易？</b><span class="ok">不会。本应用仅用于个人记录。</span></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>三、我们如何使用信息</h2>
+      <ul>
+        <li>提供账户管理、记账、资产统计、图表分析、投资持仓和盈亏展示等核心功能。</li>
+        <li>支持你为交易记录添加图片凭证，或为账户设置自定义图标。</li>
+        <li>根据你主动输入的代码或关键词查询行情、净值、汇率等公开数据。</li>
+        <li>在你启用相关功能时，用于数据备份、恢复或同步。</li>
+        <li>用于应用安全、问题排查、兼容性改进和体验优化。</li>
+      </ul>
+      <p class="note">Deep Ledger 不提供证券、基金、加密货币或其他金融产品交易服务，不托管用户资金，也不构成投资建议。</p>
+    </section>
+
+    <section class="card">
+      <h2>四、系统权限说明</h2>
+      <ul>
+        <li><b>相册权限：</b>用于从相册选择图片作为交易凭证或账户自定义图标。</li>
+        <li><b>相机权限：</b>用于拍摄图片并附加到记账或交易记录中。</li>
+        <li><b>网络权限：</b>用于获取行情、净值、汇率、网页内容或同步数据。</li>
+        <li><b>iCloud/文件访问（如启用）：</b>用于备份、恢复或同步你的账本数据。</li>
+      </ul>
+      <p class="note">你可以在 iOS“设置”中随时关闭相关权限。关闭权限后，对应功能可能无法使用，但不影响其他基础功能。</p>
+    </section>
+
+    <section class="card">
+      <h2>五、数据存储与保护</h2>
+      <ul>
+        <li><b>本地优先：</b>你的账本数据主要保存在设备本地。</li>
+        <li><b>备份与同步：</b>如果你主动启用备份或同步，相关数据可能被保存到你选择或授权的云端位置。</li>
+        <li><b>安全措施：</b>我们会采用合理的技术与管理措施保护数据安全，并尽量减少不必要的数据处理。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>六、第三方服务</h2>
+      <p>为了实现部分功能，本应用可能使用第三方服务或公开数据源，例如行情、净值、汇率、系统相册、iCloud 或诊断服务等。我们仅在实现功能所需范围内处理必要信息。</p>
+      <p class="note">第三方服务对其处理的信息适用其自身隐私政策。我们建议你在使用相关功能前了解对应服务的规则。</p>
+    </section>
+
+    <section class="card">
+      <h2>七、你的权利</h2>
+      <ul>
+        <li>你可以在应用内新增、修改或删除自己的账本数据。</li>
+        <li>你可以删除本地数据、关闭权限或停止使用相关功能。</li>
+        <li>如需咨询、反馈或请求协助删除相关信息，可通过本页面提供的邮箱联系我们。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>八、未成年人保护</h2>
+      <p>本应用主要面向具备独立财务记录需求的成年用户。未成年人应在监护人同意和指导下使用本应用。</p>
+    </section>
+
+    <section class="card">
+      <h2>九、政策更新</h2>
+      <p>我们可能根据功能变化、法律法规要求或产品运营需要更新本隐私政策。更新后会在本页面展示最新版本和生效日期。</p>
+    </section>
+
+    <section class="card">
+      <h2>十、联系我们</h2>
+      <p>如你对本隐私政策或数据处理方式有疑问、意见或投诉，可以通过以下方式联系我们：</p>
+      <ul>
+        <li>邮箱：<a href="mailto:2044859@qq.com">2044859@qq.com</a></li>
+        <li>应用内路径：我的 → 关于 → 意见反馈</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>© 2026 Huang Guoyang. Deep Ledger. 本页面仅用于说明 Deep Ledger 的隐私与数据处理规则。</footer>
+</body>
+</html>
